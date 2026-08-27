@@ -173,7 +173,7 @@ print(info.text)
 
 ### 7. Screenshots
 
-![alt text](<screenshots/Screenshot 2026-08-27 132129.png>)
+![alt text](screenshots/ChatBotResponseTesting.png)
 
 
 ## 🔐 Environment & API Key Management
@@ -564,7 +564,7 @@ This project is available for educational and development purposes.
 
 ## 👨‍💻 Author
 
-**MD Zahid**
+**Prince Kumar**
 
 B.Tech — Computer Science & Engineering
 
